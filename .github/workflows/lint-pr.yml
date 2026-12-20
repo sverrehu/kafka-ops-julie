@@ -11,7 +11,7 @@ permissions:
   contents: read
 jobs:
   trigger:
-    uses: statnett/github-workflows/.github/workflows/lint-pr.yaml@a800c0a62cc5c55776080e3e71c45d08ac4209c7 # main
+    uses: statnett/github-workflows/.github/workflows/lint-pr.yaml@d4163fd69c5b2035a95bba5feef332190edb21ee # main
     permissions:
       pull-requests: write
       statuses: write
